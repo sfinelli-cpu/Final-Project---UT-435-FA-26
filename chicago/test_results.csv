@@ -1,0 +1,31 @@
+outcome,predictor,spearman_rho,spearman_p,n,kruskal_H,kruskal_p
+Third spaces within 15-min walk,Median household income,0.3622,0.0,776,129.9534,0.0
+Third spaces within 15-min walk,% Black (non-Hispanic),-0.1475,0.0,776,129.9534,0.0
+Third spaces within 15-min walk,% Hispanic/Latino,-0.2162,0.0,776,129.9534,0.0
+Third spaces within 15-min walk,% White (non-Hispanic),0.517,0.0,776,129.9534,0.0
+Third spaces within 15-min walk,% households with no car,0.4108,0.0,776,129.9534,0.0
+Free public spaces within 15-min walk,Median household income,-0.1586,0.0,776,77.8506,0.0
+Free public spaces within 15-min walk,% Black (non-Hispanic),0.3524,0.0,776,77.8506,0.0
+Free public spaces within 15-min walk,% Hispanic/Latino,-0.4047,0.0,776,77.8506,0.0
+Free public spaces within 15-min walk,% White (non-Hispanic),-0.0567,0.1144,776,77.8506,0.0
+Free public spaces within 15-min walk,% households with no car,0.5529,0.0,776,77.8506,0.0
+Commercial spaces within 15-min walk,Median household income,0.5794,0.0,776,251.9489,0.0
+Commercial spaces within 15-min walk,% Black (non-Hispanic),-0.4792,0.0,776,251.9489,0.0
+Commercial spaces within 15-min walk,% Hispanic/Latino,0.0427,0.235,776,251.9489,0.0
+Commercial spaces within 15-min walk,% White (non-Hispanic),0.7308,0.0,776,251.9489,0.0
+Commercial spaces within 15-min walk,% households with no car,0.1687,0.0,776,251.9489,0.0
+Kinds of third space reachable (0-7),Median household income,0.2753,0.0,776,61.8186,0.0
+Kinds of third space reachable (0-7),% Black (non-Hispanic),-0.2805,0.0,776,61.8186,0.0
+Kinds of third space reachable (0-7),% Hispanic/Latino,0.0262,0.4653,776,61.8186,0.0
+Kinds of third space reachable (0-7),% White (non-Hispanic),0.4634,0.0,776,61.8186,0.0
+Kinds of third space reachable (0-7),% households with no car,0.2409,0.0,776,61.8186,0.0
+% of reachable spaces that are free,Median household income,-0.6635,0.0,776,325.7734,0.0
+% of reachable spaces that are free,% Black (non-Hispanic),0.6047,0.0,776,325.7734,0.0
+% of reachable spaces that are free,% Hispanic/Latino,-0.145,0.0001,776,325.7734,0.0
+% of reachable spaces that are free,% White (non-Hispanic),-0.7898,0.0,776,325.7734,0.0
+% of reachable spaces that are free,% households with no car,-0.023,0.5228,776,325.7734,0.0
+Walk to nearest library (m),Median household income,-0.0492,0.1711,776,3.7923,0.2848
+Walk to nearest library (m),% Black (non-Hispanic),0.0581,0.1056,776,3.7923,0.2848
+Walk to nearest library (m),% Hispanic/Latino,-0.0165,0.6456,776,3.7923,0.2848
+Walk to nearest library (m),% White (non-Hispanic),-0.1361,0.0001,776,3.7923,0.2848
+Walk to nearest library (m),% households with no car,-0.2128,0.0,776,3.7923,0.2848
